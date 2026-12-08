@@ -5,13 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Where the data comes from, and where it goes · retake-vrs</title>
 <meta name="description" content="Every month Valve ranks the Counter-Strike teams, and the best of each region are invited to the Majors. retake-vrs recomputes those standings with Valve&#39;s own model and plays the race to each Major thousands of times.">
-<meta name="snapshot" content="2026-11-02">
 <link rel="alternate" hreflang="en" href="data.html">
 <link rel="alternate" hreflang="fr" href="fr/data.html">
 <link rel="preload" href="assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.621e1946a1.css">
+<link rel="stylesheet" href="assets/site.128a9c93e5.css">
 <script>try{var t=localStorage.getItem("rv-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<script src="assets/site.4df07db769.js" defer></script>
+<script src="assets/site.5959fce70a.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -33,7 +32,7 @@
     <div class="tools">
       <div class="search js-only">
         <input id="q" type="search" autocomplete="off" placeholder="Search a team or a player" aria-label="Search a team or a player"
-               data-index="assets/search.json" data-assets="assets/" data-home="" data-none="No team or player matches.">
+               data-index="assets/search.json" data-home="" data-none="No team or player matches.">
         <ul id="q-results" hidden></ul>
       </div>
       <div class="seg js-only" role="group" aria-label="Theme">
@@ -46,12 +45,12 @@
   </div>
 </header>
 <nav class="subnav" aria-label="Where the data comes from, and where it goes"><div class="wrap">
-<a href="how-it-works.html">How it works</a><a href="points.html">The points</a><a href="simulations.html">The simulations</a><a href="data.html" aria-current="page">Where the data goes</a><a href="roadmap.html">Roadmap</a></div></nav>
+<a href="how-it-works.html">How it works</a><a href="data.html" aria-current="page">Where the data goes</a></div></nav>
 <main id="content" class="wrap">
-  <p class="fresh">Valve standings of 2 Nov 2026 · built 2026-11-20 13:17 UTC</p>
+  <p class="fresh">Standings as of 7 Dec 2026 · built 2026-12-08 06:01 UTC</p>
 <section class="head">
   <h1>Where the data comes from, and where it goes</h1>
-  <p class="lede">Before you see a team&#39;s points on this site, the numbers go through six steps.</p>
+  <p class="lede">Before you see a team&#39;s points on this site, the numbers go on a long trip. Here it is, step by step, like a recipe.</p>
 </section>
 
 <ol class="journey" aria-label="Where the data comes from, and where it goes">
@@ -72,81 +71,79 @@
   <li class="step">
     <span class="step-n" aria-hidden="true">3</span>
     <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="18" width="44" height="34" rx="4"/><path d="M10 28h44"/><circle cx="32" cy="40" r="5"/><path d="M32 40v4"/></svg>
-    <h2>We save a copy</h2>
-    <p>We save every list exactly as it was published. We never change this copy, so we can always check where a number comes from.</p>
+    <h2>We copy it into a safe box</h2>
+    <p>We copy those lists into a safe box. We never write on the copy, so we can always go back and check.</p>
     <p class="tech"><span>The grown-up name</span>Bronze · Google Cloud Storage</p>
   </li>
   <li class="step">
     <span class="step-n" aria-hidden="true">4</span>
     <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="10" width="40" height="44" rx="4"/><path d="M12 25h40M12 40h40"/><path d="M27 18h10M27 33h10M27 48h10"/></svg>
-    <h2>We put it in tables and check it</h2>
-    <p>We write the data in tables, with one row per team or per match, and check that nothing is missing or wrong. If a check fails, everything stops.</p>
+    <h2>We sort and check</h2>
+    <p>We put each piece in the right drawer and check that nothing is missing. If something looks wrong, everything stops.</p>
     <p class="tech"><span>The grown-up name</span>Silver · BigQuery tables and quality checks</p>
   </li>
   <li class="step">
     <span class="step-n" aria-hidden="true">5</span>
     <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="5"/><rect x="20" y="14" width="24" height="10" rx="2"/><path d="M22 32h4M30 32h4M38 32h4M22 40h4M30 40h4M38 40h4M22 48h4M30 48h12"/></svg>
     <h2>We do the maths</h2>
-    <p>We compute each team&#39;s points with the same formulas as Valve. Then the computer plays the next events thousands of times to count who gets a place at the Major.</p>
+    <p>We use Valve&#39;s own recipe to give each team points. Then the computer plays the next tournaments thousands of times to see who could be invited.</p>
     <p class="tech"><span>The grown-up name</span>Gold · the model in Python and the simulation</p>
   </li>
   <li class="step">
     <span class="step-n" aria-hidden="true">6</span>
     <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="20" width="36" height="28" rx="8"/><circle cx="25" cy="33" r="3.5"/><circle cx="39" cy="33" r="3.5"/><path d="M27 41h10M32 20v-7"/><circle cx="32" cy="11" r="2.5"/><path d="M14 32h-5M55 32h-5"/></svg>
-    <h2>A program builds the website</h2>
-    <p>Twice a day, a program starts on its own, looks for new matches and builds every page again, in English and in French.</p>
+    <h2>A robot builds the website</h2>
+    <p>Twice a day, a little robot wakes up, looks for new matches and rebuilds every page, in English and in French.</p>
     <p class="tech"><span>The grown-up name</span>Cloud Run job at 06:00 and 18:00 UTC · GitHub Pages</p>
   </li>
 </ol>
 
 <section class="card" aria-labelledby="funnel">
-  <h2 id="funnel">Many matches, few places</h2>
-  <p class="lede">Many matches go in. Few teams get a place at the Major. The bars are drawn to scale.</p>
+  <h2 id="funnel">From a lot to a few</h2>
+  <p class="lede">Lots of matches go in. A handful of teams come out with a ticket to the Major. The bars are drawn to scale.</p>
   <div class="grid2">
-<div><h3>Matches</h3><div class="chart-box"><svg class="chart scale-bars" viewBox="0 0 420 98" width="420" height="98" role="img" aria-label="Matches">
-<g data-tip="Matches written down, two years: 19,948"><title>Matches written down, two years: 19,948</title>
-<text class="bar-label" x="0" y="20">Matches written down, two years</text>
-<rect class="bar-fill" x="0" y="26" width="350.0" height="16" rx="4"/>
-<text class="bar-value" x="358.0" y="39">19,948</text></g>
-<g data-tip="Matches that count, the last six months: 5,917"><title>Matches that count, the last six months: 5,917</title>
-<text class="bar-label" x="0" y="66">Matches that count, the last six months</text>
-<rect class="bar-fill" x="0" y="72" width="103.8" height="16" rx="4"/>
-<text class="bar-value" x="111.8" y="85">5,917</text></g>
-</svg></div></div>    <div><h3>Teams</h3><div class="chart-box"><svg class="chart scale-bars" viewBox="0 0 420 98" width="420" height="98" role="img" aria-label="Teams">
-<g data-tip="Teams with points: 376"><title>Teams with points: 376</title>
+    <div><h3>Teams</h3><div class="chart-box"><svg class="chart scale-bars" viewBox="0 0 420 98" width="420" height="98" role="img" aria-label="Teams">
+<g data-tip="Teams with points: 359"><title>Teams with points: 359</title>
 <text class="bar-label" x="0" y="20">Teams with points</text>
 <rect class="bar-fill" x="0" y="26" width="350.0" height="16" rx="4"/>
-<text class="bar-value" x="358.0" y="39">376</text></g>
+<text class="bar-value" x="358.0" y="39">359</text></g>
 <g data-tip="Teams invited to the PGL Major Singapore 2026: 32"><title>Teams invited to the PGL Major Singapore 2026: 32</title>
 <text class="bar-label" x="0" y="66">Teams invited to the PGL Major Singapore 2026</text>
-<rect class="bar-fill" x="0" y="72" width="29.8" height="16" rx="4"/>
-<text class="bar-value" x="37.8" y="85">32</text></g>
+<rect class="bar-fill" x="0" y="72" width="31.2" height="16" rx="4"/>
+<text class="bar-value" x="39.2" y="85">32</text></g>
 </svg></div></div>
   </div>
-  <p class="note">Numbers of the 2 Nov 2026 standings: OpenVRS (Liquipedia), Valve.</p>
+  <p class="note">Numbers of the 7 Dec 2026 standings: Valve.</p>
 </section>
 
-<section class="card" aria-labelledby="layers">
-  <h2 id="layers">What we do at each layer</h2>
-  <p class="lede">Between the published files and this site, the data goes through three layers, called bronze, silver and gold. Each layer does one job. A layer only starts when the one before it has finished without errors.</p>
-  <div class="layers">
-    <article class="layer bronze"><h3>Bronze: keep the files as they were published</h3><ul>
-<li>We save each file exactly as it was published, byte for byte, in Google Cloud Storage.</li><li>We never change a saved file. A new version is saved as a new file.</li><li>For each file we compute a checksum: a number calculated from all the bytes of the file. If one byte changes, the number changes, so we can show the file is the original.</li><li>We write the list of files, the manifest, last. If it is missing, the next layer does not start.</li>    </ul></article>
-    <article class="layer silver"><h3>Silver: turn the files into checked tables</h3><ul>
-<li>We read every file and write its data in BigQuery tables, with one row per team, per match or per prize.</li><li>Each column has a fixed type: a date must be a date, a number must be a number. No row may appear twice.</li><li>Each match appears on the page of both teams. We check that both pages give the same result.</li><li>If one check fails, nothing is written and the run stops.</li>      <li><b>On the 2 Nov 2026 standings: 376 teams and 11,146 match rows.</b></li>
-    </ul></article>
-    <article class="layer gold"><h3>Gold: compute the points and the chances</h3><ul>
-      <li>We compute every team&#39;s points with the formulas above, rewritten in Python from Valve&#39;s model.</li>
-      <li><b>We compare our numbers with the points Valve published: they match for 376 teams out of 376.</b></li>
-<li>The computer plays the next events 5,000 times and counts how often each team gets a place at the Major.</li>      <li>The results go into the tables that this site reads.</li>
-    </ul></article>
-  </div>
+<section class="card" aria-labelledby="weight">
+  <h2 id="weight">Old matches count less</h2>
+  <p class="lede">A match from last week counts fully. A match from five months ago counts only a little. After six months, it does not count at all: it is like it fell out of the window.</p>
+  <div class="chart-box"><svg class="chart age-weight" viewBox="0 0 960 210" width="960" height="210" role="img" aria-label="Old matches count less">
+<line class="grid" x1="64" x2="908" y1="166.0" y2="166.0"/>
+<text class="axis" x="56.0" y="170.0" text-anchor="end">0%</text>
+<line class="grid" x1="64" x2="908" y1="91.0" y2="91.0"/>
+<text class="axis" x="56.0" y="95.0" text-anchor="end">50%</text>
+<line class="grid" x1="64" x2="908" y1="16.0" y2="16.0"/>
+<text class="axis" x="56.0" y="20.0" text-anchor="end">100%</text>
+<text class="axis" x="64.0" y="184.0" text-anchor="middle">8 mo. ago</text>
+<text class="axis" x="275.0" y="184.0" text-anchor="middle">6 mo. ago</text>
+<text class="axis" x="380.5" y="184.0" text-anchor="middle">5 mo. ago</text>
+<text class="axis" x="486.0" y="184.0" text-anchor="middle">4 mo. ago</text>
+<text class="axis" x="591.5" y="184.0" text-anchor="middle">3 mo. ago</text>
+<text class="axis" x="697.0" y="184.0" text-anchor="middle">2 mo. ago</text>
+<text class="axis" x="802.5" y="184.0" text-anchor="middle">1 mo. ago</text>
+<text class="axis" x="908.0" y="184.0" text-anchor="middle">Today</text>
+<path class="area" d="M64.0 166.0 L275.0 166.0 L802.5 16.0 L908.0 16.0 L908.0 166.0 Z"/>
+<path class="line" d="M64.0 166.0 L275.0 166.0 L802.5 16.0 L908.0 16.0"/>
+<rect class="full-band" x="802.5" y="16" width="105.5" height="150"/>
+<text class="note-label" x="855.2" y="38.0" text-anchor="middle">counts fully</text>
+<text class="note-label" x="169.5" y="154.0" text-anchor="middle">too old, does not count</text>
+<text class="axis" x="908.0" y="206.0" text-anchor="end">How old the match is →</text>
+</svg></div>
 </section>
 
-<div class="cards">
-  <a class="card" href="points.html"><h3>How the points work</h3><p>Why a team has its points: four steps, a real example, the formulas.</p></a>
-  <a class="card" href="simulations.html"><h3>How the race is simulated</h3><p>Where the chances come from, what they mean, and their limits.</p></a>
-</div>
+<p><a href="how-it-works.html">How it works →</a></p>
 </main>
 <footer><div class="wrap">
   <p>Model and standings: Valve. Event data: HLTV.org, as credited by Valve. <a href="https://github.com/ValveSoftware/counter-strike_regional_standings">Valve</a></p>
